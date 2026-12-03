@@ -106,11 +106,3 @@ This project reflects my ability to approach a business problem through **data p
 
 It demonstrates my interest in building analytical solutions that go beyond model predictions and help translate data into meaningful business understanding.
 
-👨‍💻 About Me
-
-I am an MSc Data Science graduate interested in Data Analytics, Business Intelligence, and predictive analytics.
-My technical interests include Python, SQL, Power BI, machine learning, and interactive dashboard development.
-
-🔗 GitHub Profile
-🔗 LinkedIn Profile
-Turning data into insights. Turning insights into better decisions.
